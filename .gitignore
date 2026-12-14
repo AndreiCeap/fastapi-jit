@@ -7,3 +7,4 @@ AGENTS.md
 __pycache__/
 .venv/
 .pytest_cache/
+docs/terminal.mp4
