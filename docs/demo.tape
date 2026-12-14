@@ -11,7 +11,7 @@ Set Padding 20
 Set TypingSpeed 25ms
 
 Hide
-Type "export PS1='[andrei]> ' && cd /home/ola/claude-projects/1claw-contest/Andrei/fastapi-jit" Enter
+Type "export PS1='[andrei]> ' && cd /home/ola/claude-projects/1claw-contest/Andrei/current/fastapi-jit" Enter
 Type ".venv/bin/uvicorn app:app --port 8765 --log-level warning >/dev/null 2>&1 & PID=$! && sleep 3 && clear" Enter
 Show
 
