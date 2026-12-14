@@ -1,5 +1,7 @@
 # fastapi-jit
 
+_My Stripe key now lives for exactly one request. Commitment issues, but make it security._
+
 **A FastAPI dependency that reads its secret from [1Claw](https://1claw.co) on every request.** The Stripe key is never in `os.environ`, a `.env` file, a log or the response. The endpoint shows only its length and a short fingerprint.
 
 ![demo](docs/demo.gif)
